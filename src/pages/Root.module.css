@@ -1,0 +1,17 @@
+:root {
+  /* Cores principais e de ação */
+  --cor-primaria: #3D3D3D;
+  --cor-destaque: #44925A;
+
+  /* Fundos e superfícies */
+  --cor-fundo: #E0E0E0;
+
+  /* Tipografia */
+  --cor-texto: #E6E6E6;
+  --cor-texto-fundo: #181818;
+
+  /* Elementos de apoio (bordas, ícones e estados inativos) */
+  --cor-borda: #949494;
+  --cor-apoio: #898989;
+  --cor-hover: #039403d5;
+}

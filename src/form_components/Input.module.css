@@ -1,0 +1,21 @@
+.campo {
+    display: flex;
+    flex-flow: column nowrap;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 0.6em;
+}
+
+.campo input {
+    border: none;
+    outline: none;
+    padding: 0.7em;
+}
+
+.campo input::placeholder {
+    color: var(--cor-apoio);
+}

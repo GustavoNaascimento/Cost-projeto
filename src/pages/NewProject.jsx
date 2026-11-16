@@ -1,8 +1,14 @@
+import Form from "../components/Form.jsx"
+
 function NewProject() {
     return(
         <>
-        <h1>Terceira pagina</h1>
-        </>
+            <section id="projetos">
+                <h1>Criar pojetos</h1>
+                <p>Crie seu projetos lojo abaixo</p>
+                <Form btnText="Criar"/>
+            </section>
+        </>    
     )
 }
 

@@ -1,0 +1,16 @@
+.btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.btn button {
+    width: 300px;
+    padding: 5px 20px;
+    
+}
+
+.btn button:hover {
+    color: var(--cor-hover);
+    background-color: lightgray;
+}

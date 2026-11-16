@@ -1,0 +1,10 @@
+.btn_link {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
+    padding: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.btn_link:hover {
+    color: var(--cor-apoio);
+}

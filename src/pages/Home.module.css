@@ -1,0 +1,26 @@
+.cont_home {
+    color: var(--cor-texto-letra);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+h1 {
+    font-size: 2.5em;
+}
+p {
+    color: var(--cor-apoio);
+}
+.span_cont {
+    background-color: var(--cor-primaria);
+    color: var(--cor-destaque);
+    padding: 2px 8px;
+    margin-left: 10px;
+    text-shadow: 1px 0px 40px;
+}
+.cont_img {
+    width: 500px;
+}
