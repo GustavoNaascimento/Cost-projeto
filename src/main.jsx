@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import { createBrowserRouter } from "react-router";
+import { createHashRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import Home from './pages/Home.jsx';
 import Projects from './pages/Projects.jsx';
@@ -11,7 +11,7 @@ import Contact from './pages/Contatc.jsx';
 import App from './App.jsx';
 import Project from './pages/Project.jsx';
 
-const router = createBrowserRouter([
+const router = createHashRouter([
   {
     path: "/",
     element: <App />,
