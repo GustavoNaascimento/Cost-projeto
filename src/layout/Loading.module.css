@@ -1,0 +1,48 @@
+.skelton_cont {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.skelton_cont h4,
+.skelton_cont p,
+.skelton_btn div,
+.skelton_btn button {
+    background: linear-gradient(90deg, #cfcfcf 25%, #e8e8e8 50%, #cfcfcf 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite linear;
+    border: none;
+    border-radius: 3px;
+}
+
+.skelton_cont h4 {
+    height: 28px;
+    margin-bottom: 1em;
+}
+
+.skelton_cont p {
+    height: 18px;
+    margin-bottom: 1em;
+}
+
+.skelton_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 1em;
+}
+
+.skelton_btn div {
+    width: 80px;
+    height: 32px;
+}
+
+.skelton_btn button {
+    width: 60px;
+    height: 32px;
+}
+
+@keyframes shimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}

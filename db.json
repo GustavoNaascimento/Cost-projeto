@@ -1,0 +1,70 @@
+{
+  "projects": [
+    {
+      "name": "test",
+      "budget": "10000",
+      "category": {
+        "id": "2",
+        "name": "Designer"
+      },
+      "cost": 300,
+      "services": [
+        {
+          "name": "test",
+          "cost": "300",
+          "description": "bla bla bla",
+          "id": "5500a738-1b08-4839-bd4f-e196dd279253"
+        }
+      ],
+      "id": "mh2kkFusH2s"
+    },
+    {
+      "name": "test2",
+      "budget": "30000",
+      "category": {
+        "id": "3",
+        "name": "Planejamento"
+      },
+      "cost": 200,
+      "services": [
+        {
+          "name": "test",
+          "cost": "200",
+          "description": "bla bla bla",
+          "id": "d2da76bd-19aa-442a-8d01-4804386b4999"
+        }
+      ],
+      "id": "O6BeO6rZjDk"
+    },
+    {
+      "name": "teste3",
+      "budget": "1241342",
+      "category": {
+        "id": "3",
+        "name": "Planejamento"
+      },
+      "cost": 0,
+      "services": [],
+      "id": "JiMa5lenPR0"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "2",
+      "name": "Designer"
+    },
+    {
+      "id": "3",
+      "name": "Planejamento"
+    },
+    {
+      "id": "4",
+      "name": "logística"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,16 @@
+.cont_message {
+    color: black;
+    width: 100%;
+    margin-bottom: 1em;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.success {
+    background-color: #90ee90b0;
+}
+
+.error {
+    background-color: #bd050588;
+}

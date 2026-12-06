@@ -8,7 +8,7 @@ function Navegation() {
       <nav>
         <ul>
           <li><NavLink to="/">Home</NavLink></li>
-          <li><NavLink to="/newproject">Projetos</NavLink></li>
+          <li><NavLink to="/projects">Projetos</NavLink></li>
           <li><NavLink to="/company">Empresa</NavLink></li>
           <li><NavLink to="/contact">Contato</NavLink></li>
         </ul>

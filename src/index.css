@@ -54,6 +54,7 @@ header {
   padding: 0px 50px;
   min-height: 90px;
 }
+
 #logo {
   display: flex;
   align-items: center;
@@ -114,7 +115,7 @@ footer p {
   color: var(--cor-hover);
 }
 
-#projetos {
+#new-projetos {
   color: var(--cor-texto-letra);
   height: 100%;
   display: flex;
@@ -127,4 +128,9 @@ footer p {
   width: 500px;
   margin-top: 50px;
   padding: 0 20px 20px;
+}
+
+#cont-projetos {
+  color: var(--cor-texto-letra);
+  height: 100%;
 }
