@@ -5,7 +5,8 @@
 }
 
 .btn button {
-    width: 300px;
+    width: 100%;
+    max-width: 300px;
     padding: 5px 20px;
     
 }

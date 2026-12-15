@@ -1,8 +1,10 @@
 .myprojects {
     width: 100%;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
-    align-items: start;
+    align-items: center;
+    gap: 15px;
     margin-bottom: 30px;
 }
 
@@ -10,4 +12,22 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
+}
+
+@media (max-width: 1100px) {
+    #projetos_container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    #projetos_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    #projetos_container {
+        grid-template-columns: 1fr;
+    }
 }

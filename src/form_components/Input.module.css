@@ -11,6 +11,8 @@
 }
 
 .campo input {
+    width: 100%;
+    font-size: 1rem;
     border: none;
     outline: none;
     padding: 0.7em;

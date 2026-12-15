@@ -1,7 +1,21 @@
+.cont_card {
+    height: 100%;
+    min-width: 0;
+}
+
 .card_project {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
     border: 1px solid var(--cor-primaria);
     border-radius: 5px;
     padding: 10px;
+}
+
+.card_project h4,
+.card_project p {
+    overflow-wrap: anywhere;
 }
 
 .card_project h4 {
@@ -52,7 +66,10 @@
     display: flex;
     align-items: center;
     justify-content: end;
-    margin-top: 1em;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    margin-top: auto;
+    padding-top: 1em;
 }
 
 .card_project_actions a,

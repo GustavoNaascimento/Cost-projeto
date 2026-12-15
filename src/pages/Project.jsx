@@ -188,13 +188,12 @@ function Project() {
                                 [1, 2].map((n) => <Loading key={n} />)
                             ) : (
                                 services?.map((service) => (
-                                    <div>
+                                    <div key={service.id}>
                                         <ServiceCard
                                             id={service.id}
                                             name={service.name}
                                             cost={service.cost}
                                             description={service.description}
-                                            key={service.id}
                                             handleRemove={removeService}
                                         />
                                     </div>

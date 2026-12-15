@@ -24,8 +24,7 @@
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
-html, body {
-  overflow-y: scroll; /* Garante que a rolagem continue ativa */
+html {
   scrollbar-width: none; /* Firefox */
   -ms-overflow-style: none; /* Internet Explorer e Edge antigo */
 }
@@ -38,20 +37,36 @@ body,
 #root {
   background-color: var(--cor-fundo);
   color: var(--cor-texto);
-  height: 100vh;
 }
+/* min-height (e não height) deixa a página crescer com o conteúdo.
+   100dvh evita o "pulo" da barra de endereço no celular. */
+body,
 #root {
   min-height: 100vh;
+  min-height: 100dvh;
+}
+#root {
   display: flex;
   flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 1.2rem + 3vw, 2.5rem);
+  overflow-wrap: anywhere;
 }
 header {
   background-color: var(--cor-primaria);
   display: flex;
-  flex-flow: row nowrap;
+  flex-flow: row wrap;
   justify-content: space-between;
   align-items: center;
-  padding: 0px 50px;
+  gap: 0 20px;
+  padding: 0 clamp(1rem, 4vw, 50px);
   min-height: 90px;
 }
 
@@ -66,9 +81,10 @@ header {
 }
 nav ul {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 0 10px;
   list-style: none;
 }
 ul a {
@@ -81,9 +97,8 @@ ul a:hover {
 }
 main {
   flex: 1;
-  min-height: 100vh;
-  min-width: 100vw;
-  padding: 2rem;
+  width: 100%;
+  padding: clamp(1rem, 4vw, 2rem);
 }
 footer {
   background-color: var(--cor-primaria);
@@ -94,9 +109,11 @@ footer p {
 }
 #rodape {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  padding: 10px 0px;
+  gap: 8px 0;
+  padding: 10px 1rem;
 }
 #social-midias {
   padding-left: 10px;
@@ -117,20 +134,40 @@ footer p {
 
 #new-projetos {
   color: var(--cor-texto-letra);
-  height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: 40px;
+  text-align: center;
+  margin-top: clamp(1rem, 4vw, 40px);
 }
 
 #form_cont {
-  width: 500px;
-  margin-top: 50px;
-  padding: 0 20px 20px;
+  width: 100%;
+  max-width: 500px;
+  margin-top: clamp(1.5rem, 5vw, 50px);
+  padding: 0 0 20px;
+  text-align: left;
 }
 
 #cont-projetos {
   color: var(--cor-texto-letra);
-  height: 100%;
+}
+
+/* Celulares: menu centralizado embaixo da logo */
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  ul a {
+    padding: 8px;
+  }
+}
+
+/* Telas maiores: volta o respiro lateral do formulário */
+@media (min-width: 601px) {
+  #form_cont {
+    padding: 0 20px 20px;
+  }
 }
