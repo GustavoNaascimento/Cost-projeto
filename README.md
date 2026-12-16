@@ -205,5 +205,5 @@ npm run dev
 
 Desenvolvido por **Gustavo** — estudante de Análise e Desenvolvimento de Sistemas.
 
-- GitHub: [@SEU-USUARIO](https://github.com/SEU-USUARIO)
-- LinkedIn: [seu-perfil](https://linkedin.com/in/seu-perfil)
+- GitHub: https://github.com/GustavoNaascimento
+- LinkedIn: https://www.linkedin.com/in/gusttavo-do-nascimento
